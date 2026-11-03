@@ -1,0 +1,582 @@
+@font-face {
+  font-family: "Cormorant Garamond";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(/assets/font-0.woff2) format("truetype");
+}
+@font-face {
+  font-family: "Cormorant Garamond";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(/assets/font-1.woff2) format("truetype");
+}
+@font-face {
+  font-family: "Cormorant Garamond";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(/assets/font-2.woff2) format("truetype");
+}
+@font-face {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(/assets/font-3.woff2) format("truetype");
+}
+@font-face {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(/assets/font-4.woff2) format("truetype");
+}
+@font-face {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(/assets/font-5.woff2) format("truetype");
+}
+
+:root {
+  color-scheme: dark;
+  --text: #e8e1d4;
+  --muted: #a9a69f;
+  --line: #ffffff19;
+  --gold: #d7b37b;
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  overflow: hidden;
+  background: #101316;
+  color: var(--text);
+  font:
+    13px Inter,
+    system-ui,
+    sans-serif;
+}
+button,
+select {
+  font: inherit;
+  color: inherit;
+}
+button {
+  cursor: pointer;
+  border: 1px solid var(--line);
+  background: #15191cbd;
+  border-radius: 4px;
+  transition: background 0.2s;
+}
+button:hover,
+button:focus-visible {
+  background: #444039;
+  outline: 1px solid var(--gold);
+}
+header {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 108px;
+  padding: 25px 34px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  pointer-events: none;
+  background: linear-gradient(#101316ef, transparent);
+}
+header > * {
+  pointer-events: auto;
+}
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+.sigil {
+  font: 42px Georgia;
+  color: var(--gold);
+  border: 1px solid #d7b37b70;
+  width: 52px;
+  height: 57px;
+  display: grid;
+  place-items: center;
+  clip-path: polygon(0 0, 100% 0, 100% 88%, 50% 100%, 0 88%);
+}
+h1 {
+  font:
+    30px "Cormorant Garamond",
+    Georgia,
+    serif;
+  letter-spacing: 0.22em;
+  margin: 0;
+}
+.brand p {
+  font-size: 9px;
+  letter-spacing: 0.18em;
+  margin: 6px 0;
+  color: var(--muted);
+}
+.simulation {
+  font-size: 10px;
+  letter-spacing: 0.13em;
+  color: var(--gold);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.simulation span {
+  padding: 9px 12px;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  color: #bdb8af;
+  letter-spacing: 0.04em;
+}
+.simulation i,
+.pulse {
+  width: 5px;
+  height: 5px;
+  background: #d7b37b;
+  display: inline-block;
+  border-radius: 50%;
+}
+#scene {
+  position: fixed;
+  inset: 0;
+}
+canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+  touch-action: none;
+}
+#labels {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
+}
+.agent-label {
+  position: absolute;
+  left: 0;
+  top: 0;
+  transform: translate(-50%, -100%);
+  white-space: nowrap;
+  pointer-events: auto;
+  padding: 5px 8px;
+  background: #0b1119e8;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  border: 1px solid #ffffff22;
+  border-bottom: 2px solid var(--agent-color);
+  text-shadow: 0 1px 3px #000;
+  box-shadow: 0 3px 12px #0006;
+}
+.agent-label span {
+  color: var(--agent-color);
+  margin-right: 6px;
+}
+.agent-label.active {
+  background: #473b28;
+  border-color: #e4c386;
+}
+.eray-label {
+  color: #edd8ac;
+  font-size: 12px;
+  letter-spacing: 0.16em;
+}
+#navigation {
+  position: absolute;
+  top: 125px;
+  left: 30px;
+  width: 230px;
+  max-height: calc(100vh - 245px);
+  overflow: auto;
+  scrollbar-width: thin;
+  background: linear-gradient(90deg, #101316f0, #101316bd);
+  padding: 18px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  backdrop-filter: blur(12px);
+}
+.eyebrow,
+.roster-head {
+  font-size: 9px;
+  letter-spacing: 0.15em;
+  color: #a9a69f;
+}
+.eyebrow {
+  margin-bottom: 14px;
+}
+nav {
+  display: grid;
+  gap: 5px;
+}
+nav button {
+  text-align: left;
+  border-color: transparent;
+  font-size: 11px;
+  padding: 10px 8px;
+  background: transparent;
+}
+nav button b {
+  display: inline-block;
+  width: 20px;
+  font-weight: 500;
+  color: var(--accent);
+}
+nav button.selected {
+  border-color: #d7b37b4a;
+  background: #bda06a13;
+  color: #eee4d4;
+}
+.roster-head {
+  display: flex;
+  justify-content: space-between;
+  margin: 23px 0 12px;
+}
+#roster {
+  display: grid;
+  gap: 3px;
+}
+.roster-row {
+  border: 0;
+  text-align: left;
+  padding: 7px 5px;
+  background: transparent;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 10px;
+  letter-spacing: 0.05em;
+}
+.roster-row .num {
+  color: #7f8387;
+  font-size: 9px;
+}
+.roster-row .mark {
+  color: var(--accent);
+  margin-left: auto;
+}
+.roster-row.selected {
+  background: #d7b37b19;
+  color: #eedab9;
+}
+.legend {
+  border-top: 1px solid var(--line);
+  padding-top: 13px;
+  margin-top: 13px;
+  display: grid;
+  gap: 7px;
+  font-size: 9px;
+  color: #aaa69f;
+}
+.scene-caption {
+  position: absolute;
+  right: 33px;
+  top: 135px;
+  text-align: right;
+  pointer-events: none;
+}
+.scene-caption > span {
+  font-size: 9px;
+  letter-spacing: 0.14em;
+  color: var(--gold);
+}
+.scene-caption h2 {
+  font:
+    38px/1.06 "Cormorant Garamond",
+    Georgia,
+    serif;
+  font-weight: 400;
+  margin: 12px 0;
+}
+.scene-caption p {
+  font-size: 11px;
+  line-height: 1.7;
+  color: #b4b0aa;
+}
+#detail {
+  position: absolute;
+  right: 28px;
+  bottom: 128px;
+  width: 286px;
+  background: #10161de8;
+  border: 1px solid #d7b37b40;
+  border-radius: 6px;
+  padding: 22px;
+  backdrop-filter: blur(16px);
+}
+#detail .eyebrow {
+  color: var(--gold);
+  padding-right: 15px;
+}
+#detail h3 {
+  font:
+    28px "Cormorant Garamond",
+    Georgia,
+    serif;
+  margin: 6px 0;
+}
+#detail .role {
+  color: #bbb6ae;
+  font-size: 12px;
+  line-height: 1.6;
+  margin: 8px 0 18px;
+}
+#detail dl {
+  display: grid;
+  grid-template-columns: 75px auto;
+  gap: 8px;
+  font-size: 10px;
+  line-height: 1.6;
+}
+dt {
+  color: #93989b;
+}
+dd {
+  margin: 0;
+}
+#detail .path {
+  border-top: 1px solid var(--line);
+  padding-top: 15px;
+  font-size: 11px;
+  line-height: 1.8;
+  color: #dbc498;
+}
+#detail .note {
+  font-size: 10px;
+  line-height: 1.7;
+  color: #a8a7a3;
+  margin-bottom: 0;
+}
+.close {
+  position: absolute;
+  right: 10px;
+  top: 10px;
+  border: 0;
+  background: transparent;
+  font-size: 18px;
+}
+footer {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: 18px 30px 20px;
+  background: linear-gradient(transparent, #0c1117f5);
+}
+.controls {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+}
+.controls button,
+.controls label {
+  padding: 10px 12px;
+  border: 1px solid var(--line);
+  background: #10161de6;
+  border-radius: 4px;
+  font-size: 11px;
+}
+.controls label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #aaa;
+}
+select {
+  background: transparent;
+  border: 0;
+  font-size: 11px;
+}
+.hint {
+  font-size: 9px;
+  letter-spacing: 0.12em;
+  text-align: center;
+  margin-top: 13px;
+  color: #858c92;
+}
+.route-status {
+  position: absolute;
+  bottom: 115px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 11px;
+  text-align: center;
+  padding: 10px 15px;
+  background: #0b1119ca;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  white-space: nowrap;
+}
+.route-status small {
+  display: block;
+  font-size: 8px;
+  letter-spacing: 0.12em;
+  color: #8b969d;
+  margin-top: 6px;
+}
+.pulse {
+  margin-right: 7px;
+}
+#loading {
+  position: absolute;
+  inset: 0;
+  background: #101316;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  z-index: 10;
+}
+#loading h2 {
+  font: 35px Georgia;
+  font-weight: 400;
+}
+#loading p {
+  color: #aaa;
+  font-size: 12px;
+}
+#load-progress {
+  color: var(--gold);
+  font-size: 11px;
+}
+#mobile-nav {
+  display: none;
+}
+body.labels-hidden .agent-label {
+  display: none;
+}
+#detail:empty {
+  display: none;
+}
+@media (max-height: 780px) and (min-width: 801px) {
+  #navigation {
+    top: 110px;
+    padding: 12px;
+    max-height: calc(100vh - 205px);
+  }
+  .roster-row {
+    padding: 5px;
+  }
+  .roster-head {
+    margin-top: 13px;
+  }
+  nav button {
+    padding: 7px;
+  }
+  .scene-caption h2 {
+    font-size: 30px;
+  }
+  .legend {
+    display: none;
+  }
+  #detail {
+    padding: 16px;
+    bottom: 110px;
+  }
+  .route-status {
+    bottom: 105px;
+  }
+}
+@media (max-width: 800px) {
+  header {
+    padding: 16px;
+    height: 85px;
+  }
+  .brand .sigil {
+    display: none;
+  }
+  h1 {
+    font-size: 24px;
+  }
+  .brand p {
+    font-size: 7px;
+  }
+  .simulation {
+    position: absolute;
+    top: 81px;
+    left: 16px;
+    font-size: 8px;
+  }
+  .simulation span {
+    font-size: 8px;
+    padding: 5px;
+  }
+  #mobile-nav {
+    display: block;
+    padding: 9px;
+    font-size: 10px;
+  }
+  #navigation {
+    display: none;
+    top: 115px;
+    left: 16px;
+    width: 230px;
+    z-index: 4;
+    max-height: calc(100dvh - 225px);
+    background: #111920fa;
+  }
+  body.nav-open #navigation {
+    display: block;
+  }
+  .scene-caption {
+    display: none;
+  }
+  #detail {
+    right: 12px;
+    bottom: 138px;
+    width: 230px;
+    padding: 14px;
+    max-height: 40vh;
+    overflow: auto;
+  }
+  #detail h3 {
+    font-size: 23px;
+  }
+  #detail .role {
+    margin: 7px 0;
+  }
+  #detail dl {
+    margin: 8px 0;
+  }
+  #detail .note {
+    font-size: 9px;
+  }
+  .route-status {
+    bottom: 108px;
+    font-size: 9px;
+    max-width: 95%;
+    white-space: normal;
+    width: max-content;
+  }
+  .controls {
+    flex-wrap: wrap;
+    gap: 5px;
+  }
+  .controls button,
+  .controls label {
+    font-size: 10px;
+    padding: 8px;
+  }
+  footer {
+    padding: 10px 9px;
+  }
+  .hint {
+    font-size: 7px;
+    margin-top: 8px;
+  }
+  .agent-label {
+    font-size: 9px;
+    padding: 4px 5px;
+  }
+}

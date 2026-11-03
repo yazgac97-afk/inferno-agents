@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#101316" />
+    <title>INFERNO — The Intelligence Descent</title>
+    <link rel="icon" href="data:," />
+  </head>
+  <body>
+    <div id="scene"></div>
+    <div id="labels"></div>
+    <header>
+      <div class="brand">
+        <span class="sigil">Ⅸ</span>
+        <div>
+          <h1>INFERNO</h1>
+          <p>THE INTELLIGENCE DESCENT</p>
+        </div>
+      </div>
+      <div class="simulation">
+        <i></i> SIMULATION <span>ALL 14 AGENTS · NOT CREATED</span>
+      </div>
+      <button id="mobile-nav" aria-label="Show territories">
+        Territories ☰
+      </button>
+    </header>
+    <aside id="navigation">
+      <div class="eyebrow">THE FIVE TERRITORIES</div>
+      <nav id="groups"></nav>
+      <div class="roster-head">
+        <span>EMISSARIES</span><span id="count">14</span>
+      </div>
+      <div id="roster"></div>
+      <div class="legend">
+        <span>◆ Group head</span><span>● Member</span
+        ><span>◇ Independent review</span>
+      </div>
+    </aside>
+    <div class="scene-caption">
+      <span>AN ARCHITECTURE OF INTELLIGENCE</span>
+      <h2>Many voices.<br />One gatekeeper.</h2>
+      <p>
+        Explore the descent. Select an emissary<br />to reveal its place in the
+        hierarchy.
+      </p>
+    </div>
+    <aside id="detail" aria-live="polite"></aside>
+    <div class="route-status">
+      <span class="pulse"></span
+      ><span id="transit">Simulated brief traversal</span
+      ><small>ILLUSTRATIVE ONLY · NO DATA SENT</small>
+    </div>
+    <footer>
+      <div class="controls">
+        <button id="pause">Ⅱ Pause</button><button id="reset">↺ Overview</button
+        ><button id="labels-toggle">Labels on</button
+        ><label
+          >Motion
+          <select id="speed" aria-label="Simulation motion speed">
+            <option value="0.5">0.5×</option>
+            <option value="1" selected>1×</option>
+            <option value="2">2×</option>
+          </select></label
+        ><label
+          >Quality
+          <select id="quality" aria-label="Render quality">
+            <option value="high">High</option>
+            <option value="low">Low</option>
+          </select></label
+        >
+      </div>
+      <div class="hint">DRAG TO ORBIT · SCROLL TO ZOOM · RIGHT-DRAG TO PAN</div>
+    </footer>
+    <div id="loading">
+      <div class="sigil">Ⅸ</div>
+      <h2>Entering the descent</h2>
+      <p>Carving stone. Lighting the paths.</p>
+      <div id="load-progress"></div>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

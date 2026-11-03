@@ -1,0 +1,17 @@
+{
+  "cleanNpmCi": "passed",
+  "cleanProductionBuild": "passed; existing large-chunk warning only",
+  "routeTests": "passed",
+  "agentsJsonConsistency": "passed",
+  "assetHttpHashesPassed": 26,
+  "buildAssetHashesPassed": 26,
+  "sceneReady": true,
+  "agentCount": 14,
+  "territoryCount": 5,
+  "routeValid": true,
+  "pageErrors": [],
+  "failedHTTPResponses": [],
+  "renderScope": "LOW boot/load only; unchanged scene, no new GPU or visual claims",
+  "node": "v24.21.0",
+  "npm": "11.19.0"
+}

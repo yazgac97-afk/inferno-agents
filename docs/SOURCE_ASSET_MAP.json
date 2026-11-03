@@ -1,0 +1,132 @@
+[
+  {
+    "exportPath": "assets/emissary.glb",
+    "originalProjectPath": "public/assets/emissary.glb",
+    "sha256": "53f0776f662428a29a308a3cf1ab6b2c38be380bb5bc399f154ca4efcd36e190"
+  },
+  {
+    "exportPath": "assets/emissary_idle.glb",
+    "originalProjectPath": "public/assets/emissary_idle.glb",
+    "sha256": "4f32df20a9740d0bb7241a395aba87c31bcdd684db2960b179bf6f073468b322"
+  },
+  {
+    "exportPath": "assets/emissary_preview.png",
+    "originalProjectPath": "public/assets/emissary_preview.png",
+    "sha256": "ce0eda4c4dff0dfdc4656365d489758bf7a1db87aef380b9e11885d8fd382abf"
+  },
+  {
+    "exportPath": "assets/emissary_rigged.glb",
+    "originalProjectPath": "public/assets/emissary_rigged.glb",
+    "sha256": "63c94115118bc564fabc0fbb19f470b8474d3770e833dbe9c3d2139b3e7b0a24"
+  },
+  {
+    "exportPath": "assets/emissary_run.glb",
+    "originalProjectPath": "public/assets/emissary_run.glb",
+    "sha256": "dc559100ec54f5e348c004817d0c0a08649c2180930681b4d4ccab361ce3fe5b"
+  },
+  {
+    "exportPath": "assets/emissary_walk.glb",
+    "originalProjectPath": "public/assets/emissary_walk.glb",
+    "sha256": "dc6965c0b1edaa20379be330ae838b756d7691d669b43a9cac8bbf961e77423c"
+  },
+  {
+    "exportPath": "assets/floor-color.jpg",
+    "originalProjectPath": "public/assets/floor-color.jpg",
+    "sha256": "16d707beaa30a62c2d7338d00bdb393213a25ec55d96322c228195a69d2fb0ea"
+  },
+  {
+    "exportPath": "assets/floor-normal.jpg",
+    "originalProjectPath": "public/assets/floor-normal.jpg",
+    "sha256": "87543879c856eee5a31f1055d329dd6151785b9a1e5840b840b18a7d036fb02d"
+  },
+  {
+    "exportPath": "assets/floor-rough.jpg",
+    "originalProjectPath": "public/assets/floor-rough.jpg",
+    "sha256": "e48bbcc83e119a4a334a0adc4aeb3f54d242e7d8f5d7db9f7105b8bdfb640e10"
+  },
+  {
+    "exportPath": "assets/font-0.woff2",
+    "originalProjectPath": "public/assets/font-0.woff2",
+    "sha256": "6d37a86241a25d63f8fe6018b4c083449886b7165c1acb15edd0f574f690ecf7"
+  },
+  {
+    "exportPath": "assets/font-1.woff2",
+    "originalProjectPath": "public/assets/font-1.woff2",
+    "sha256": "1724047c8988ca5155bff667bc48fa52e97d57aabc6b42eebbf986f21a4be20b"
+  },
+  {
+    "exportPath": "assets/font-2.woff2",
+    "originalProjectPath": "public/assets/font-2.woff2",
+    "sha256": "69e7ae35cba23d962227b86f99217c250e642e4c6f6104b4f3ec465039e4e2d8"
+  },
+  {
+    "exportPath": "assets/font-3.woff2",
+    "originalProjectPath": "public/assets/font-3.woff2",
+    "sha256": "1b08e7fc267a5c7e1d614100f604b83e7e8a0be241f0f288faa2b3ac93a683ba"
+  },
+  {
+    "exportPath": "assets/font-4.woff2",
+    "originalProjectPath": "public/assets/font-4.woff2",
+    "sha256": "8c883f63b2c4157d997319f2c8bc6995ed4357ef371940d31ca159004a4aae63"
+  },
+  {
+    "exportPath": "assets/font-5.woff2",
+    "originalProjectPath": "public/assets/font-5.woff2",
+    "sha256": "e7a1aaf7eda9f2fad4131725fa556265ec75ca7b2d756260173a040363e8d4f7"
+  },
+  {
+    "exportPath": "assets/generated/emissary-source.png",
+    "originalProjectPath": "public/assets/generated/emissary-source.png",
+    "sha256": "d6a7a8582eb4e6085a51847c6fc9c2d95ab6c3e27ac9a1f5794c2e24d9e6b5c9"
+  },
+  {
+    "exportPath": "assets/metal-color.jpg",
+    "originalProjectPath": "public/assets/metal-color.jpg",
+    "sha256": "c6b6739eac2c75ccc898e753d7833df24eafbdb9aa92fb6eabfb92abd1a680a5"
+  },
+  {
+    "exportPath": "assets/metal-normal.jpg",
+    "originalProjectPath": "public/assets/metal-normal.jpg",
+    "sha256": "994f851a84d52b51e97906021a1b7070ee6eac9a789fef041132268de47d8e6b"
+  },
+  {
+    "exportPath": "assets/metal-rough.jpg",
+    "originalProjectPath": "public/assets/metal-rough.jpg",
+    "sha256": "756308485ce742a52831453c296452f48cf0adead7d85adfffd34c08dce23ec1"
+  },
+  {
+    "exportPath": "assets/reference/botticelli-map-of-hell.jpg",
+    "originalProjectPath": "docs/art-reference/botticelli-map-of-hell.jpg",
+    "sha256": "f25c978fa34264af4a58a5f257da5750242dab4ff1235609b0dae2997dde0969"
+  },
+  {
+    "exportPath": "assets/reference/botticelli-map-of-hell.md",
+    "originalProjectPath": "docs/art-reference/botticelli-map-of-hell.md",
+    "sha256": "997886bfb473115bfdca291e558c5bcaa0928ef1cd0247b54aa41947aab5bc54"
+  },
+  {
+    "exportPath": "assets/reference/concept.png",
+    "originalProjectPath": "docs/reference.png",
+    "sha256": "86d384bbbd78dc4ea14a2d10bd2bbdbc89ac0b8d7c947e61807664d48a1b01cf"
+  },
+  {
+    "exportPath": "assets/sky.hdr",
+    "originalProjectPath": "public/assets/sky.hdr",
+    "sha256": "fd94c84997b8a3c353b62c2125a9b44e19509956986a126e472684432a02d798"
+  },
+  {
+    "exportPath": "assets/stone-color.jpg",
+    "originalProjectPath": "public/assets/stone-color.jpg",
+    "sha256": "316405f7a082508efc8876bb16f250c93eda76f24cc8866769fcf5374a0aa590"
+  },
+  {
+    "exportPath": "assets/stone-normal.jpg",
+    "originalProjectPath": "public/assets/stone-normal.jpg",
+    "sha256": "a246133eac342ad2f354a7c0313807c3e831e7bfa4b7c830fe1a17fa1b4ad9f5"
+  },
+  {
+    "exportPath": "assets/stone-rough.jpg",
+    "originalProjectPath": "public/assets/stone-rough.jpg",
+    "sha256": "ab02992035992239c2a7efa361780d8a8998b147f942e8488e78df1f319d0e30"
+  }
+]

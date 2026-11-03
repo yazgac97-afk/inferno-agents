@@ -1,0 +1,645 @@
+{
+  "schemaVersion": 1,
+  "provenance": {
+    "data": "src/data.js exports (unmodified values)",
+    "layout": "src/main.js anchor/group/color/advance functions executed in a restricted documentation harness",
+    "note": "derived fields are documentation additions, not original data.js fields; base anchors are not static animated positions"
+  },
+  "simulationOnly": true,
+  "groups": [
+    {
+      "id": "A",
+      "name": "Markets & Economics",
+      "color": "#e9b35c",
+      "head": 2,
+      "ids": [
+        2,
+        3,
+        5
+      ],
+      "angle": 0.1,
+      "center": [
+        1.7470847913194927,
+        3,
+        17.41257289236545
+      ]
+    },
+    {
+      "id": "B",
+      "name": "Global Intelligence",
+      "color": "#7aafd7",
+      "head": 4,
+      "ids": [
+        4,
+        1,
+        6
+      ],
+      "angle": 1.3566370614359173,
+      "center": [
+        17.100219805880243,
+        3,
+        3.719204564228894
+      ]
+    },
+    {
+      "id": "C",
+      "name": "Knowledge & Research",
+      "color": "#b099df",
+      "head": 7,
+      "ids": [
+        7,
+        8
+      ],
+      "angle": 2.6132741228718346,
+      "center": [
+        8.821432263808626,
+        3,
+        -15.113978060558253
+      ]
+    },
+    {
+      "id": "D",
+      "name": "Operations & Personal",
+      "color": "#85b6a0",
+      "head": 9,
+      "ids": [
+        9,
+        10
+      ],
+      "angle": 3.869911184307752,
+      "center": [
+        -11.648274837391583,
+        3,
+        -13.060156710874113
+      ]
+    },
+    {
+      "id": "E",
+      "name": "Personal Mastery",
+      "color": "#de9296",
+      "head": 13,
+      "ids": [
+        13,
+        14
+      ],
+      "angle": 5.126548245743669,
+      "center": [
+        -16.020462023616783,
+        3,
+        7.04235731483801
+      ]
+    }
+  ],
+  "agents": [
+    {
+      "id": 1,
+      "name": "HERMES",
+      "role": "Global News Intelligence",
+      "group": "B",
+      "to": 4,
+      "head": false,
+      "status": "NOT CREATED",
+      "derived": {
+        "color": "#7aafd7",
+        "baseAnchor": [
+          16.885581022765294,
+          3,
+          8.035368910238565
+        ],
+        "positionAtSimulationTimeZero": [
+          17.49533370002989,
+          3,
+          8.627569613183656
+        ],
+        "reportingPath": [
+          1,
+          4,
+          12,
+          0
+        ],
+        "reportingNames": [
+          "HERMES",
+          "STRATEGOS",
+          "JANUS",
+          "ERAY"
+        ]
+      }
+    },
+    {
+      "id": 2,
+      "name": "MONETA",
+      "role": "Global Macroeconomics",
+      "group": "A",
+      "to": 12,
+      "head": true,
+      "status": "NOT CREATED",
+      "derived": {
+        "color": "#e9b35c",
+        "baseAnchor": [
+          1.6073180080139335,
+          3,
+          16.019567060976215
+        ],
+        "positionAtSimulationTimeZero": [
+          2.257040849990912,
+          3,
+          16.00058737148038
+        ],
+        "reportingPath": [
+          2,
+          12,
+          0
+        ],
+        "reportingNames": [
+          "MONETA",
+          "JANUS",
+          "ERAY"
+        ]
+      }
+    },
+    {
+      "id": 3,
+      "name": "MERCATOR",
+      "role": "Financial Markets Research",
+      "group": "A",
+      "to": 2,
+      "head": false,
+      "status": "NOT CREATED",
+      "derived": {
+        "color": "#e9b35c",
+        "baseAnchor": [
+          -2.4241584669882936,
+          3,
+          18.542207412466535
+        ],
+        "positionAtSimulationTimeZero": [
+          -1.8500147635198156,
+          3,
+          17.915422754256475
+        ],
+        "reportingPath": [
+          3,
+          2,
+          12,
+          0
+        ],
+        "reportingNames": [
+          "MERCATOR",
+          "MONETA",
+          "JANUS",
+          "ERAY"
+        ]
+      }
+    },
+    {
+      "id": 4,
+      "name": "STRATEGOS",
+      "role": "Geopolitical & Strategic Intelligence",
+      "group": "B",
+      "to": 12,
+      "head": true,
+      "status": "NOT CREATED",
+      "derived": {
+        "color": "#7aafd7",
+        "baseAnchor": [
+          15.732202221409825,
+          3,
+          3.4216681990905826
+        ],
+        "positionAtSimulationTimeZero": [
+          15.694259028181898,
+          3,
+          2.772776594823993
+        ],
+        "reportingPath": [
+          4,
+          12,
+          0
+        ],
+        "reportingNames": [
+          "STRATEGOS",
+          "JANUS",
+          "ERAY"
+        ]
+      }
+    },
+    {
+      "id": 5,
+      "name": "BYZANTION",
+      "role": "Turkey & Emerging Markets",
+      "group": "A",
+      "to": 2,
+      "head": false,
+      "status": "NOT CREATED",
+      "derived": {
+        "color": "#e9b35c",
+        "baseAnchor": [
+          6.059604630984039,
+          3,
+          17.690991823980838
+        ],
+        "positionAtSimulationTimeZero": [
+          5.4163225099723,
+          3,
+          17.135394746246767
+        ],
+        "reportingPath": [
+          5,
+          2,
+          12,
+          0
+        ],
+        "reportingNames": [
+          "BYZANTION",
+          "MONETA",
+          "JANUS",
+          "ERAY"
+        ]
+      }
+    },
+    {
+      "id": 6,
+      "name": "EMPOROS",
+      "role": "Corporate & Business Intelligence",
+      "group": "B",
+      "to": 4,
+      "head": false,
+      "status": "NOT CREATED",
+      "derived": {
+        "color": "#7aafd7",
+        "baseAnchor": [
+          18.69765386408846,
+          3,
+          -0.29620934951133226
+        ],
+        "positionAtSimulationTimeZero": [
+          17.850913946577993,
+          3,
+          -0.2218352135878021
+        ],
+        "reportingPath": [
+          6,
+          4,
+          12,
+          0
+        ],
+        "reportingNames": [
+          "EMPOROS",
+          "STRATEGOS",
+          "JANUS",
+          "ERAY"
+        ]
+      }
+    },
+    {
+      "id": 7,
+      "name": "PROMETHEUS",
+      "role": "Technology, AI & Science",
+      "group": "C",
+      "to": 12,
+      "head": true,
+      "status": "NOT CREATED",
+      "derived": {
+        "color": "#b099df",
+        "baseAnchor": [
+          8.115717682703938,
+          3,
+          -13.904859815713595
+        ],
+        "positionAtSimulationTimeZero": [
+          7.705394368086929,
+          3,
+          -13.400741994681932
+        ],
+        "reportingPath": [
+          7,
+          12,
+          0
+        ],
+        "reportingNames": [
+          "PROMETHEUS",
+          "JANUS",
+          "ERAY"
+        ]
+      }
+    },
+    {
+      "id": 8,
+      "name": "CLIO",
+      "role": "History, Culture & Intellectual Research",
+      "group": "C",
+      "to": 7,
+      "head": false,
+      "status": "NOT CREATED",
+      "derived": {
+        "color": "#b099df",
+        "baseAnchor": [
+          12.860021458847458,
+          3,
+          -13.5760763137949
+        ],
+        "positionAtSimulationTimeZero": [
+          12.959088282970377,
+          3,
+          -12.731869132850436
+        ],
+        "reportingPath": [
+          8,
+          7,
+          12,
+          0
+        ],
+        "reportingNames": [
+          "CLIO",
+          "PROMETHEUS",
+          "JANUS",
+          "ERAY"
+        ]
+      }
+    },
+    {
+      "id": 9,
+      "name": "PRAETOR",
+      "role": "Executive Operations",
+      "group": "D",
+      "to": 12,
+      "head": true,
+      "status": "NOT CREATED",
+      "derived": {
+        "color": "#85b6a0",
+        "baseAnchor": [
+          -10.716412850400257,
+          3,
+          -12.015344174004184
+        ],
+        "positionAtSimulationTimeZero": [
+          -10.200528738898308,
+          3,
+          -11.61991581955822
+        ],
+        "reportingPath": [
+          9,
+          12,
+          0
+        ],
+        "reportingNames": [
+          "PRAETOR",
+          "JANUS",
+          "ERAY"
+        ]
+      }
+    },
+    {
+      "id": 10,
+      "name": "PENATES",
+      "role": "Personal Intelligence & Lifestyle",
+      "group": "D",
+      "to": 9,
+      "head": false,
+      "status": "NOT CREATED",
+      "derived": {
+        "color": "#85b6a0",
+        "baseAnchor": [
+          -8.937650665144558,
+          3,
+          -16.425845506026196
+        ],
+        "positionAtSimulationTimeZero": [
+          -8.096696155514683,
+          3,
+          -16.549520534763516
+        ],
+        "reportingPath": [
+          10,
+          9,
+          12,
+          0
+        ],
+        "reportingNames": [
+          "PENATES",
+          "PRAETOR",
+          "JANUS",
+          "ERAY"
+        ]
+      }
+    },
+    {
+      "id": 11,
+      "name": "MOMUS",
+      "role": "Independent Red Team & Verification",
+      "group": "R",
+      "to": 12,
+      "head": false,
+      "status": "NOT CREATED",
+      "derived": {
+        "color": "#e87371",
+        "baseAnchor": [
+          -8,
+          0,
+          1
+        ],
+        "positionAtSimulationTimeZero": [
+          -7.5320662456865906,
+          0,
+          0.3511255887506751
+        ],
+        "reportingPath": [
+          11,
+          12,
+          0
+        ],
+        "reportingNames": [
+          "MOMUS",
+          "JANUS",
+          "ERAY"
+        ]
+      }
+    },
+    {
+      "id": 12,
+      "name": "JANUS",
+      "role": "Chef / Chief Intelligence Officer",
+      "group": "J",
+      "to": 0,
+      "head": false,
+      "status": "NOT CREATED",
+      "derived": {
+        "color": "#f6d49b",
+        "baseAnchor": [
+          0,
+          0,
+          2
+        ],
+        "positionAtSimulationTimeZero": [
+          -0.09587972967263977,
+          0,
+          1.4584216793132303
+        ],
+        "reportingPath": [
+          12,
+          0
+        ],
+        "reportingNames": [
+          "JANUS",
+          "ERAY"
+        ]
+      }
+    },
+    {
+      "id": 13,
+      "name": "PEITHO",
+      "role": "Social Dynamics & Consensual Dating",
+      "group": "E",
+      "to": 12,
+      "head": true,
+      "status": "NOT CREATED",
+      "derived": {
+        "color": "#de9296",
+        "baseAnchor": [
+          -14.738825061727443,
+          3,
+          6.478968729650969
+        ],
+        "positionAtSimulationTimeZero": [
+          -15.276912266633119,
+          3,
+          6.11432896232327
+        ],
+        "reportingPath": [
+          13,
+          12,
+          0
+        ],
+        "reportingNames": [
+          "PEITHO",
+          "JANUS",
+          "ERAY"
+        ]
+      }
+    },
+    {
+      "id": 14,
+      "name": "VIRTUS",
+      "role": "Fear, Courage & Personal Psychology",
+      "group": "E",
+      "to": 13,
+      "head": false,
+      "status": "NOT CREATED",
+      "derived": {
+        "color": "#de9296",
+        "baseAnchor": [
+          -18.383793349479905,
+          3,
+          3.4243454971159752
+        ],
+        "positionAtSimulationTimeZero": [
+          -19.216094419258525,
+          3,
+          3.5968996313619144
+        ],
+        "reportingPath": [
+          14,
+          13,
+          12,
+          0
+        ],
+        "reportingNames": [
+          "VIRTUS",
+          "PEITHO",
+          "JANUS",
+          "ERAY"
+        ]
+      }
+    }
+  ],
+  "edges": [
+    {
+      "from": 1,
+      "to": 4,
+      "kind": "member brief"
+    },
+    {
+      "from": 2,
+      "to": 12,
+      "kind": "group brief"
+    },
+    {
+      "from": 3,
+      "to": 2,
+      "kind": "member brief"
+    },
+    {
+      "from": 4,
+      "to": 12,
+      "kind": "group brief"
+    },
+    {
+      "from": 5,
+      "to": 2,
+      "kind": "member brief"
+    },
+    {
+      "from": 6,
+      "to": 4,
+      "kind": "member brief"
+    },
+    {
+      "from": 7,
+      "to": 12,
+      "kind": "group brief"
+    },
+    {
+      "from": 8,
+      "to": 7,
+      "kind": "member brief"
+    },
+    {
+      "from": 9,
+      "to": 12,
+      "kind": "group brief"
+    },
+    {
+      "from": 10,
+      "to": 9,
+      "kind": "member brief"
+    },
+    {
+      "from": 11,
+      "to": 12,
+      "kind": "immutable review"
+    },
+    {
+      "from": 12,
+      "to": 0,
+      "kind": "synthesis"
+    },
+    {
+      "from": 13,
+      "to": 12,
+      "kind": "group brief"
+    },
+    {
+      "from": 14,
+      "to": 13,
+      "kind": "member brief"
+    }
+  ],
+  "receiver": {
+    "id": 0,
+    "name": "ERAY",
+    "isAgent": false,
+    "role": "Decision authority / receiving endpoint",
+    "anchor": [
+      0,
+      1.4,
+      -8.6
+    ]
+  },
+  "sourceFragments": {
+    "anchorSource": "const anchors = {\n  0: new T.Vector3(0, 1.4, -8.6),\n  12: new T.Vector3(0, 0, 2),\n  11: new T.Vector3(-8, 0, 1),\n};\n",
+    "groupSource": "for (let k = 0; k < 5; k++) {\n  const g = groups[k],\n    a = (k * 2 * Math.PI) / 5 + 0.1;\n  g.angle = a;\n  g.center = new T.Vector3(Math.sin(a) * 17.5, 3, Math.cos(a) * 17.5);\n  groupMats[g.id] = new T.MeshStandardMaterial({\n    color: g.color,\n    emissive: g.color,\n    emissiveIntensity: 0.65,\n    roughness: 0.5,\n  });\n  annulus(14.5, 14.6, 3.04, 0.05, groupMats[g.id], a - 0.41, 0.82);\n  g.ids.forEach((id, j) => {\n    const angle = a + (j === 0 ? 0 : j === 1 ? -0.23 : 0.23),\n      r = j === 0 ? 16.1 : 18.7;\n    anchors[id] = new T.Vector3(Math.sin(angle) * r, 3, Math.cos(angle) * r);\n  });\n  \n}",
+    "colorSource": "function colorFor(a) {\n  return (\n    groups.find((g) => g.id === a.group)?.color ||\n    (a.id === 11 ? \"#e87371\" : \"#f6d49b\")\n  );\n}\n",
+    "motionSource": "function advance(dt) {\n  if (paused || document.hidden) return;\n  time += dt * speed;\n  for (const a of agents) {\n    const ent = entities[a.id];\n    if (!ent) continue;\n    const t = time * 0.35 + a.id * 0.8,\n      r = a.id === 12 ? 0.55 : a.id === 11 ? 0.8 : a.head ? 0.65 : 0.85;\n    ent.root.position.copy(anchors[a.id]);\n    ent.root.position.x += Math.sin(t) * r;\n    ent.root.position.z += Math.cos(t) * r;\n    ent.root.rotation.y = t + Math.PI / 2;\n    ent.mixer.update(dt * speed * 0.55);\n    ent.lantern.rotation.z = Math.sin(t * 6) * 0.05;\n  }\n  sparks.rotation.y = time * 0.008;\n}\n"
+  },
+  "routeValidation": true
+}

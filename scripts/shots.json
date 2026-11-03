@@ -1,0 +1,1 @@
+{"shots":[{"name":"overview","js":"window.__INFERNO__.reset(); document.querySelector('#detail').innerHTML='';","settle_ms":2500},{"name":"personal-mastery","js":"window.__INFERNO__.selectAgent(13);window.__INFERNO__.focusGroup('E');","settle_ms":2500},{"name":"independent-review","js":"window.__INFERNO__.reset();window.__INFERNO__.selectAgent(11);","settle_ms":2500}]}
